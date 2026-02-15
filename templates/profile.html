@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<style>
+    body { font-family: Arial, sans-serif; background: #f4f4f9; display: flex; justify-content: center; padding: 20px; }
+    .card { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 500px; }
+    .stat-box { background: #e9ecef; padding: 15px; border-radius: 4px; margin-top: 15px; }
+    .btn { background: #6c757d; color: white; text-decoration: none; padding: 10px; border-radius: 4px; display: inline-block; margin-top: 10px; }
+</style>
+<div class="card">
+    <h2>Profile Information</h2>
+    <p><b>Name:</b> {{ user[2] }} {{ user[3] }}</p>
+    <p><b>Email:</b> {{ user[4] }}</p>
+    <p><b>Address:</b> {{ user[5] }}</p>
+    
+    <div class="stat-box">
+        <h3>File Details</h3>
+        <p>File: Limerick.txt</p>
+        <p><b>Word Count: {{ user[6] }}</b></p>
+        <a href="/download" class="btn">Download File</a>
+    </div>
+</div>

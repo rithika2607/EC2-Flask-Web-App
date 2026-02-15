@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<style>
+    body { font-family: Arial, sans-serif; background: #f4f4f9; display: flex; justify-content: center; align-items: center; height: 100vh; }
+    .card { background: white; padding: 2rem; border-radius: 8px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+    input[type="submit"] { background: #28a745; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; }
+</style>
+<div class="card">
+    <h2>Almost there, {{ username }}!</h2>
+    <p>Please upload your <b>Limerick.txt</b> file to complete registration.</p>
+    <form action="/process_upload/{{ username }}" method="POST" enctype="multipart/form-data">
+        <input type="file" name="limerick" accept=".txt" required><br><br>
+        <input type="submit" value="Upload & View Profile">
+    </form>
+</div>
